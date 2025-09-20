@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flyypi Birds</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ranking -->
+  <div id="ranking">
+    <h3>🏆 Ranking</h3>
+    <ul id="rankingList"></ul>
+    <button id="resetRanking">Reiniciar Ranking</button>
+  </div>
+
+  <!-- Canvas del juego -->
+  <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+  <!-- ✅ Botón flotante de salto -->
+  <button id="jumpBtn">⏫</button>
+
+  <!-- Menú inicial -->
+  <div id="menu">
+    <h2>Ingresa tu nombre</h2>
+    <input type="text" id="playerName" placeholder="Tu nombre" maxlength="15">
+    <h2>Elige tu avatar</h2>
+    <div id="avatars">
+      <button class="avatar-btn" data-avatar="🐦">🐦 Pájaro</button>
+      <button class="avatar-btn" data-avatar="🐇">🐇 Conejo</button>
+      <button class="avatar-btn" data-avatar="🐸">🐸 Rana</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="utils.js"></script>
+  <script src="bird.js"></script>
+  <script src="pipe.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

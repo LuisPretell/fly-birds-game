@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f0f0;
+}
+
+/* Ranking */
+#ranking {
+  position: fixed;
+  left: 10px;
+  top: 10px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 10px;
+  width: 160px;
+  height: auto;
+  text-align: left;
+}
+
+#ranking h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+#ranking ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#resetRanking {
+  margin-top: 10px;
+  width: 100%;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#resetRanking:hover {
+  background: #cc0000;
+}
+
+/* Canvas */
+#gameCanvas {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #333;
+  background: #87ceeb;
+}
+
+/* Menú inicial */
+#menu {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+  width: 250px;
+  display: block;
+}
+
+#avatars button {
+  margin: 5px;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+#avatars button:hover {
+  background: #ddd;
+}
+
+/* Botón flotante */
+#jumpBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 50%;
+  background: #ff9800;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: background 0.2s;
+}
+
+#jumpBtn:hover {
+  background: #e68900;
+}
